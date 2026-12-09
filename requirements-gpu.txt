@@ -1,0 +1,3 @@
+-r requirements.txt
+# CUDA-enabled environment used for the original project setup.
+numba-cuda-mlir[cu13]==0.6.0
